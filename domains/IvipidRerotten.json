@@ -10,7 +10,7 @@
         "AAAA": ["2606:4700:4700::1111", "2606:4700:4700::1001"],
         "CNAME": "example.com",
         "MX": ["mx1.example.com", "mx2.example.com"],
-        "TXT": ["example_verification=1234567890"],
+        "TXT": ["c9775935fc62c096972ba43e9eef0e"],
         "NS": ["ns1.example.com", "ns2.example.com"],
         "SRV": [
             { "priority": 10, "weight": 60, "port": 5060, "target": "sipserver.example.com" },
